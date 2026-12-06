@@ -1,0 +1,7 @@
+# Idle gaps: the CPU has nothing to do between t=5..8 and t=13..15
+# job_id arrival_time burst_time
+P1 0 3
+P2 1 2
+P3 8 4
+P4 9 1
+P5 15 2

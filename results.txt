@@ -1,0 +1,32 @@
+Input: inputs/jobs1.txt (quantum 2)
+==================== COMPARISON ====================
+Algorithm               Avg waiting  Avg turnaround  Avg response  Context switches
+FCFS                           3.33            8.67          3.33                 2
+SJF                            3.33            8.67          3.33                 2
+SRTF                           3.00            8.33          2.00                 3
+Round Robin (q = 2)            6.00           11.33          1.00                 7
+
+Input: inputs/jobs2.txt (quantum 2)
+==================== COMPARISON ====================
+Algorithm               Avg waiting  Avg turnaround  Avg response  Context switches
+FCFS                          13.00           18.60         13.00                 4
+SJF                            8.60           14.20          8.60                 4
+SRTF                           8.60           14.20          8.60                 4
+Round Robin (q = 2)           16.80           22.40          4.00                14
+
+Input: inputs/jobs3.txt (quantum 2)
+==================== COMPARISON ====================
+Algorithm               Avg waiting  Avg turnaround  Avg response  Context switches
+FCFS                           1.00            3.40          1.00                 2
+SJF                            1.00            3.40          1.00                 2
+SRTF                           0.60            3.00          0.40                 3
+Round Robin (q = 2)            1.00            3.40          0.40                 4
+
+Input: inputs/jobs4.txt (quantum 2)
+==================== COMPARISON ====================
+Algorithm               Avg waiting  Avg turnaround  Avg response  Context switches
+FCFS                          17.10           21.00         17.10                 9
+SJF                           13.40           17.30         13.40                 9
+SRTF                           6.90           10.80          4.20                10
+Round Robin (q = 2)           14.50           18.40          5.90                20
+
